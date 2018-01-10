@@ -3,7 +3,6 @@
 - [Sticker Giant](https://www.stickergiant.com/) - $181.74 for 1000 die-cut vinyl stickers min. 2x2"
 - [Sticker Robot](https://stickerobot.com) - $189 for 1000 die-cut vinyl stickers min. 2x2" - recommended by Mitch Altman
 - [PS Print](https://www.psprint.com/stickers/vinyl-stickers) - $54 for 1000 die-cut vinyl stickers min. 2x2" - Local (W. Oakland), cheapest in the country, but much lower quality 
-##Sticker Paper
 - [StickerMule](https://www.stickermule.com/products/die-cut-stickers) - $213 for 1000 2x2" die-cut stickers, 117 for 1000 1x1" circle stickers
 
 ## Pre-cut Sticker Paper
